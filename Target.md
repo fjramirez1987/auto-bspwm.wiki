@@ -4,7 +4,7 @@
 settarget X.X.X.X
 ```
 
-## Borra objetivo
+## Borrar objetivo
 
 ```shell
 settarget
